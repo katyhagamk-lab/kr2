@@ -27,20 +27,27 @@
         </nav>
 
         <!-- начало уникального содержания страницы -->
-        <main>
+        <!-- id у main используется как закладка для ссылок «к началу страницы» -->
+        <main id="top_of_page">
             <!-- Все тексты этой страницы подставляет js/program.js из data/program.json -->
             <h5 id="program-title">Я и моя образовательная программа</h5>
-            <p id="program-description"></p>
 
-            <h6>О программе</h6>
-            <p>
-                <span id="program-details"></span>
-                <span id="programUrl"></span>
+            <p class="page_links">
+                <a href="#section_1">О программе</a> |
+                <a href="#section_2">Основные участники программы</a>
             </p>
 
-            <h6>Основные участники программы</h6>
+            <p id="program-description"></p>
+
+            <h6 id="section_1">О программе</h6>
+            <p id="program-details"></p>
+            <p id="programUrl"></p>
+            <a href="#top_of_page">к началу страницы</a>
+
+            <h6 id="section_2">Основные участники программы</h6>
             <!-- Карточки создаёт js/program.js из data/program.json -->
             <div id="people-list"></div>
+            <a href="#top_of_page">к началу страницы</a>
         </main>
         <!-- окончание уникального содержания страницы -->
 

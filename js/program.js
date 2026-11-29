@@ -15,7 +15,7 @@ fetch("./data/program.json")
     document.querySelector("#program-details").textContent = data.program.details;
     // Вставляем ссылку на сайт программы.
     document.querySelector("#programUrl").innerHTML =
-      `<a href="${data.program.programUrl}" target="_blank"><br>${data.program.programUrl}</a>`;
+      `<a href="${data.program.programUrl}" target="_blank">${data.program.programUrl}</a>`;
     // Находим блок для карточек и заполняем его.
     document.querySelector("#people-list").innerHTML = data.people
       // Метод map() для каждого человека возвращает строку с разметкой карточки.
