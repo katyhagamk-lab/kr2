@@ -1,0 +1,203 @@
+/* Общие правила для всех страниц сайта */
+
+* {
+  margin: 0.2rem;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Контейнер не даёт странице растягиваться на очень широком экране */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+h5 {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+h6 {
+  font-size: 1.1rem;
+  margin-top: 1rem;
+}
+
+header,
+nav,
+main,
+footer {
+  padding: 1rem;
+  border: 1px solid #ccc;
+}
+
+/* Шапка с фотографией Москвы на фоне */
+header {
+  background-image: url(../images/header.jpg);
+  background-size: cover;
+  background-position: center;
+  background-color: #333;
+  color: white;
+}
+
+/* Тёмная полупрозрачная подложка, чтобы белый текст читался на фотографии */
+header h5,
+header p {
+  padding: 0.3rem;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+header h5 {
+  font-size: 1.8rem;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Картинка не может стать шире своего блока */
+img {
+  max-width: 100%;
+}
+
+/* Ссылки */
+a {
+  color: rgb(0, 110, 190);
+}
+
+/* Выделение текущей страницы в навигации */
+.active {
+  background-color: #ddd;
+  font-weight: bold;
+}
+
+/* Навигация */
+nav ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+}
+
+/* Ссылки на разделы внутри страницы */
+.page_links {
+  text-align: center;
+}
+
+/* Два блока рядом на широком экране (страница «Маршруты») */
+.two_columns {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.two_columns div {
+  width: 45%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+}
+
+/* Формы */
+label {
+  display: block;
+  margin-bottom: 1.2rem;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+  display: block;
+  width: 80%;
+  padding: 0.3rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+}
+
+/* Места (#node_for_insert) */
+#node_for_insert {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 0;
+  list-style: none;
+}
+
+#node_for_insert li {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+}
+
+/* Участники программы (#people-list) */
+#people-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+#people-list div {
+  display: flex;
+  flex-direction: column;
+  width: 260px;
+  margin: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+}
+
+#people-list img {
+  align-self: center;
+  height: 250px;
+}
+
+.margin_01rem {
+  margin: 0.1rem;
+}
+
+/* Планшет: карточки и блоки становятся шире */
+@media (max-width: 900px) {
+  #node_for_insert li {
+    width: 44%;
+  }
+
+  .two_columns div {
+    width: 100%;
+  }
+}
+
+/* Смартфон: всё выстраивается в один столбец */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+  }
+
+  #node_for_insert li,
+  #people-list div {
+    width: 100%;
+  }
+
+  input[type="text"],
+  input[type="number"],
+  input[type="date"],
+  select {
+    width: 95%;
+  }
+}
