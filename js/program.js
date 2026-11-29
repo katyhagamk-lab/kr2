@@ -19,7 +19,6 @@ fetch("./data/program.json")
     // Находим блок для карточек и заполняем его.
     document.querySelector("#people-list").innerHTML = data.people
       // Метод map() для каждого человека возвращает строку с разметкой карточки.
-      // Внутренний map() делает то же самое для списка ссылок человека.
       .map(person => `
         <div>
           <img src="${person.photo}" alt="${person.alt}">
@@ -27,7 +26,8 @@ fetch("./data/program.json")
           <h6>${person.name}</h6>
           <p class="margin_01rem">${person.note}</p>
           <a href="mailto:${person.email}">${person.email}</a>
-          ${person.links.map(link => `<a href="${link.url}" target="_blank">${link.text}</a>`).join("")}
+          <a href="${person.siteUrl}" target="_blank">${person.siteText}</a>
+          <a href="${person.site2Url}" target="_blank">${person.site2Text}</a>
         </div>
       `)
       // Объединяем массив строк в одну строку без запятых.

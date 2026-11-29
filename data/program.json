@@ -13,10 +13,10 @@
       "photo": "./images/student.jpg",
       "alt": "Фото студентки",
       "note": "2 курс, группа БММ253",
-      "links": [
-        { "text": "Контрольная работа 1", "url": "https://katyhagamk-lab.github.io/site/" },
-        { "text": "Контрольная работа 2", "url": "https://katyhagamk-lab.github.io/kr2/" }
-      ]
+      "siteText": "Контрольная работа 1",
+      "siteUrl": "https://katyhagamk-lab.github.io/site/",
+      "site2Text": "Контрольная работа 2",
+      "site2Url": "https://katyhagamk-lab.github.io/kr2/"
     },
     {
       "role": "Академический руководитель образовательной программы",
@@ -25,9 +25,10 @@
       "photo": "./images/head.jpg",
       "alt": "Фото руководителя программы",
       "note": "Высшая школа бизнеса, департамент маркетинга, доцент",
-      "links": [
-        { "text": "Страница на сайте ВШЭ", "url": "https://www.hse.ru/staff/amiantov" }
-      ]
+      "siteText": "Страница на сайте ВШЭ",
+      "siteUrl": "https://www.hse.ru/staff/amiantov",
+      "site2Text": "Расписание",
+      "site2Url": "https://www.hse.ru/staff/amiantov/timetable"
     },
     {
       "role": "Менеджер образовательной программы",
@@ -36,9 +37,10 @@
       "photo": "./images/manager.jpg",
       "alt": "Фото менеджера программы",
       "note": "Высшая школа бизнеса, центр сопровождения учебного процесса, менеджер",
-      "links": [
-        { "text": "Страница на сайте ВШЭ", "url": "https://www.hse.ru/org/persons/832476461" }
-      ]
+      "siteText": "Страница на сайте ВШЭ",
+      "siteUrl": "https://www.hse.ru/org/persons/832476461",
+      "site2Text": "Учебный офис программы",
+      "site2Url": "https://www.hse.ru/ba/marketing/study_office"
     }
   ]
 }
